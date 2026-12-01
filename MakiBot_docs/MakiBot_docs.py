@@ -157,6 +157,5 @@ def index() -> rf.Component:
 
 
 # Add state and page to the app.
-app = rf.App(state=State, stylesheets=["styles.css"])
+app = rf.App(stylesheets=["styles.css"])
 app.add_page(index, meta=[{"char_set": "UTF-8"}], title="Comandos de MakiBot", image="/iconbook.png", route="/")
-app._compile()
